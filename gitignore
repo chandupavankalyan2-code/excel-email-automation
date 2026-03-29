@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+venv/
+env/
+
+# Excel files (contain real data)
+*.xlsx
+*.xls
+*.csv
+
+# Credentials — NEVER commit these!
+secrets.py
+config.py
+.env
+
+# OS
+.DS_Store
+Thumbs.db
